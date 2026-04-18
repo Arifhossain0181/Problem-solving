@@ -18,5 +18,5 @@ function countVowels(s: string): number {
     }
     return count;
 }
-const input = "Hello World";
+const  input = "Hello World";
 console.log(countVowels(input)); // Output: 3
